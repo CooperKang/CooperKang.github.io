@@ -1,10 +1,11 @@
 {
-  "at": "2026-11-25T04:10:32.540Z",
+  "at": "2026-12-17T05:41:03.302Z",
   "paths": {
     "/": 22,
     "/family-tree": 9,
     "/first-home": 6,
     "/squash": 45,
+    "/squash/finder": 3,
     "/wedding": 14
   }
 }
